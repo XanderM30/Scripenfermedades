@@ -1,0 +1,74 @@
+[
+  {
+    "nombre": "Gripe",
+    "sintomas": ["Fiebre", "Tos", "Cansancio", "Dolor de cabeza"],
+    "tips": ["Bebe mucha agua", "Descansa 8 horas"]
+  },
+  {
+    "nombre": "Resfriado común",
+    "sintomas": ["Congestión nasal", "Estornudos", "Dolor de garganta"],
+    "tips": ["Mantente abrigado", "Toma líquidos calientes"]
+  },
+  {
+    "nombre": "Gastroenteritis",
+    "sintomas": ["Náuseas", "Vómito", "Diarrea", "Dolor abdominal", "Cansancio"],
+    "tips": ["Mantente hidratado", "Evita alimentos pesados", "Descansa"]
+  },
+   {
+    "nombre": "Influeza",
+    "sintomas": ["Fiebre", "Dolor de cabeza", "Cansancio", "Dolor muscular", "Tos seca"],
+    "tips": ["Mantente hidratado", "Descansa lo suficiente", "Evita el contacto cercano con personas enfermas"]
+  },
+  {
+    "nombre": "Amigdalitis",
+    "sintomas": ["Dolor de garganta", "Fiebre", "Dificultad para tragar", "Ganglios inflamados"],
+    "tips": ["Toma líquidos tibios", "Evita alimentos duros", "Haz gárgaras con agua tibia y sal"]
+  },
+  {
+    "nombre": "Sinusitis",
+    "sintomas": ["Dolor facial", "Congestión nasal", "Presión en la frente", "Mucosidad espesa"],
+    "tips": ["Inhalación de vapor", "Mantente hidratado", "Evita cambios bruscos de temperatura"]
+  },
+  {
+    "nombre": "Bronquitis",
+    "sintomas": ["Tos persistente", "Dificultad para respirar", "Fatiga", "Opresión en el pecho"],
+    "tips": ["Evita fumar", "Bebe agua frecuentemente", "Descansa adecuadamente"]
+  },
+  {
+    "nombre": "Migraña",
+    "sintomas": ["Dolor de cabeza intenso", "Sensibilidad a la luz", "Náuseas", "Mareo"],
+    "tips": ["Descansa en un lugar oscuro", "Aplica compresas frías", "Evita ruidos fuertes"]
+  },
+  {
+    "nombre": "Otitis media",
+    "sintomas": ["Dolor de oído", "Fiebre", "Pérdida temporal de audición", "Secreción del oído"],
+    "tips": ["Evita mojar los oídos", "Aplica calor tibio externo", "Mantente hidratado"]
+  },
+  {
+    "nombre": "Alergia estacional",
+    "sintomas": ["Estornudos", "Picazón nasal", "Ojos llorosos", "Congestión"],
+    "tips": ["Evita exponerte al polen", "Lava tu rostro al regresar a casa", "Mantén ventanas cerradas"]
+  },
+  {
+    "nombre": "Anemia por deficiencia de hierro",
+    "sintomas": ["Cansancio", "Palidez", "Mareos", "Uñas frágiles"],
+    "tips": ["Consume alimentos ricos en hierro", "Complementa con vitamina C", "Evita té o café después de comer"]
+  },
+  {
+    "nombre": "Dermatitis atópica",
+    "sintomas": ["Picazón intensa", "Piel seca", "Irritación", "Enrojecimiento"],
+    "tips": ["Usa cremas hidratantes", "Evita agua muy caliente", "No te rasques"]
+  },
+  {
+    "nombre": "Infección urinaria",
+    "sintomas": ["Ardor al orinar", "Aumento de frecuencia urinaria", "Dolor pélvico", "Orina turbia"],
+    "tips": ["Bebe mucha agua", "Evita aguantar las ganas de orinar", "Mantén buena higiene"]
+  },
+  {
+    "nombre": "Hipertensión arterial",
+    "sintomas": ["Dolor de cabeza", "Mareos", "Visión borrosa", "Zumbido en los oídos"],
+    "tips": ["Reduce el consumo de sal", "Haz ejercicio regular", "Evita el estrés"]
+  }
+]
+
+
